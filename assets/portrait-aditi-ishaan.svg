@@ -49,12 +49,12 @@
     <!-- groom: head, tilak and safa turban with kalgi -->
     <rect x="99" y="150" width="10" height="12" rx="3" fill="#C58C68"/>
     <circle cx="104" cy="142" r="13" fill="#C58C68"/>
-    <path d="M104.5 136.5V140" stroke="#C0262E" stroke-width="1.8" stroke-linecap="round"/>
-    <path d="M89.5 146C86 134 86 118 92 113C98 109 111 109 117 113C123 118 123 134 119.5 146C116 139 110 134.5 104.5 134.5C99 134.5 93 139 89.5 146Z" fill="#B3262E"/>
-    <path d="M88 133C97 126 112 126 121 133M88.5 125C98 119 111 119 120.5 125M92 117C99 114 110 114 117 117" fill="none" stroke="#8E1B22" stroke-width="1.2"/>
-    <path d="M104.5 134.5L97 113.5M104.5 134.5L112 113" fill="none" stroke="#E9C46A" stroke-width="1.2"/>
-    <circle cx="104.5" cy="121" r="2.8" fill="#E9C46A" stroke="#B8893E" stroke-width=".8"/>
-    <path d="M104.5 118.5C103.5 112 105.5 107 109 104C108 109 107 114 105.5 118.5Z" fill="#FFFFFF" stroke="#E2C47E" stroke-width=".6"/>
+    <path d="M104.5 137.5V140.5" stroke="#C0262E" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M90.5 144C88 130 92 117 104 116C116 117 120 130 117.5 144C114 138.5 110 135.5 104.5 135.5C99 135.5 94 138.5 90.5 144Z" fill="#B3262E"/>
+    <path d="M90 133C98 128 111 128 118.5 133M92 125.5C99 121.5 110 121.5 117 125.5" fill="none" stroke="#8E1B22" stroke-width="1.1"/>
+    <path d="M104.5 135.5L98.5 118.5M104.5 135.5L110.5 118.5" fill="none" stroke="#E9C46A" stroke-width="1.1"/>
+    <circle cx="104.5" cy="124" r="2.4" fill="#E9C46A" stroke="#B8893E" stroke-width=".7"/>
+    <path d="M104.5 122C103.8 117 105.3 113.5 108 111C107.3 115 106.5 118.5 105.4 122Z" fill="#FFFFFF" stroke="#E2C47E" stroke-width=".5"/>
     </g>
     <g transform="translate(6 0)">
     <!-- bride: pheran -->
