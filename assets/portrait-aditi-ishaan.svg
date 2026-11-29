@@ -50,11 +50,11 @@
     <rect x="99" y="150" width="10" height="12" rx="3" fill="#C58C68"/>
     <circle cx="104" cy="142" r="13" fill="#C58C68"/>
     <path d="M104 133.5V137" stroke="#C0262E" stroke-width="1.8" stroke-linecap="round"/>
-    <path d="M118 128C126 132 128 146 124 160L120 158C123 146 121 136 116 132Z" fill="#B3262E"/>
-    <path d="M88 136C86 120 94 110 106 110C118 110 124 120 121 134C110 128 98 129 88 136Z" fill="#B3262E"/>
-    <path d="M89 130C98 122 110 121 120 126M90 124C99 116 110 115 119 119M96 114L116 130" fill="none" stroke="#E9C46A" stroke-width="1.4"/>
-    <circle cx="105" cy="118" r="3" fill="#E9C46A" stroke="#B8893E" stroke-width=".8"/>
-    <path d="M105 115C104 106 108 100 113 97C111 103 109 109 106 115Z" fill="#FFFFFF" stroke="#E2C47E" stroke-width=".6"/>
+    <path d="M88 138C85 128 86 117 92 113C98 109 111 109 117 113C123 117 124 128 121 138C111 132 98 132 88 138Z" fill="#B3262E"/>
+    <path d="M88.5 131C98 126 111 126 121 131M89.5 124C98 119 111 119 120.5 124M92 117C99 114 110 114 117 117" fill="none" stroke="#8E1B22" stroke-width="1.2"/>
+    <path d="M104.5 133L97 113.5M104.5 133L112 113" fill="none" stroke="#E9C46A" stroke-width="1.2"/>
+    <circle cx="104.5" cy="121" r="2.8" fill="#E9C46A" stroke="#B8893E" stroke-width=".8"/>
+    <path d="M104.5 118.5C103.5 112 105.5 107 109 104C108 109 107 114 105.5 118.5Z" fill="#FFFFFF" stroke="#E2C47E" stroke-width=".6"/>
     </g>
     <g transform="translate(6 0)">
     <!-- bride: pheran -->
