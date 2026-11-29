@@ -19,7 +19,7 @@ window.WS_PACK={
    "cer_wanvun": "Through the rites you'll hear the women of both families sing wanvun. The tune stays the same all evening and the pitch changes with the moment. Listen for the long \"eee\" as the chorus comes in between lines.",
    "l_listen": "Listen for",
    "play_vyug": "Draw the Vyug",
-   "play_vyug_p": "Watch the threshold pattern take shape, line by line.",
+   "play_vyug_p": "Watch the circle at the threshold take shape, ring by ring.",
    "play_mirror": "Clear the mirror",
    "play_mirror2": "Mist it again",
    "play_mirror_p": "Their first look is a reflection. Tap to see it.",
@@ -46,7 +46,7 @@ window.WS_PACK={
    "cer_wanvun": "संस्कारों के दौरान आप दोनों परिवारों की महिलाओं को वनवुन गाते सुनेंगे। पूरी शाम धुन एक ही रहती है और क्षण के साथ सुर बदलता है। पंक्तियों के बीच जब समूह स्वर जुड़ता है, तो लंबा \"ई\" सुनें।",
    "l_listen": "सुनें",
    "play_vyug": "व्यूग बनाएँ",
-   "play_vyug_p": "देखें, दहलीज़ का चौक रेखा-दर-रेखा कैसे बनता है।",
+   "play_vyug_p": "देखें, दहलीज़ का गोल व्यूग रेखा-दर-रेखा कैसे बनता है।",
    "play_mirror": "दर्पण साफ़ करें",
    "play_mirror2": "फिर धुँधला करें",
    "play_mirror_p": "उनकी पहली झलक एक प्रतिबिंब है। देखने के लिए टैप करें।",
@@ -70,8 +70,8 @@ window.WS_PACK={
     "hi": "लिवुन"
    },
    "desc": {
-    "en": "The wedding begins with Livun, a ceremonial cleaning of both homes. The waza, the family cook, sets up the wuri, a mud-and-brick oven where every wedding meal will now be cooked, and the wanvun evenings begin.",
-    "hi": "विवाह की शुरुआत लिवुन से होती है, जब दोनों घरों की विधिवत सफ़ाई होती है। परिवार के रसोइए, वाज़ा, वुरि यानी मिट्टी-ईंट का चूल्हा बनाते हैं, जिस पर अब विवाह का हर भोजन पकेगा, और वनवुन की शामें शुरू होती हैं।"
+    "en": "The wedding begins with Livun, a ceremonial cleaning of both homes. The waza, the family cook, sets up the wurr, a mud-and-brick oven where every wedding meal will now be cooked. Isband is burnt to keep away the evil eye, and the wanvun evenings begin, with the women singing to the tumbaknaer.",
+    "hi": "विवाह की शुरुआत लिवुन से होती है, जब दोनों घरों की विधिवत सफ़ाई होती है। परिवार के रसोइए, वाज़ा, वुर यानी मिट्टी-ईंट का चूल्हा बनाते हैं, जिस पर अब विवाह का हर भोजन पकेगा। बुरी नज़र दूर रखने के लिए इसबंद जलाया जाता है, और वनवुन की शामें शुरू होती हैं, जब महिलाएँ तुम्बकनार की थाप पर गाती हैं।"
    }
   },
   "mas": {
@@ -171,8 +171,8 @@ window.WS_PACK={
     "hi": "व्यूग पर स्वागत"
    },
    "see": {
-    "en": "The baraat arrives at the {bride_family} home. {groom} steps onto the Vyug, a patterned square drawn on the ground in lime and colour, while the women of {bride}'s family sing wanvun. In some families {bride} joins him on the Vyug and the eldest woman of the house circles a lamp around their heads.",
-    "hi": "बारात {bride_family} परिवार के घर पहुँचती है। {groom} व्यूग पर खड़े होते हैं, जो ज़मीन पर चूने और रंगों से बना सजा हुआ चौक है, और {bride} के परिवार की महिलाएँ वनवुन गाती हैं। कुछ परिवारों में {bride} भी व्यूग पर उनके साथ खड़ी होती हैं और घर की सबसे बड़ी महिला उनके सिर के चारों ओर दीया घुमाती हैं।"
+    "en": "The baraat arrives at the {bride_family} home. {groom} steps onto the Vyug, a circular pattern drawn on the ground in lime and colour, while the women of {bride}'s family sing wanvun. In some families {bride} joins him on the Vyug and the eldest woman of the house circles a lamp around their heads.",
+    "hi": "बारात {bride_family} परिवार के घर पहुँचती है। {groom} व्यूग पर खड़े होते हैं, जो ज़मीन पर चूने और रंगों से बना एक गोल, सजा हुआ आकार है, और {bride} के परिवार की महिलाएँ वनवुन गाती हैं। कुछ परिवारों में {bride} भी व्यूग पर उनके साथ खड़ी होती हैं और घर की सबसे बड़ी महिला उनके सिर के चारों ओर दीया घुमाती हैं।"
    },
    "means": {
     "en": "The Vyug marks a threshold. Here the bride's family receives the groom as one of their own.",
@@ -478,8 +478,8 @@ window.WS_PACK={
     "hi": "व्यूग"
    },
    "d": {
-    "en": "A patterned square drawn at the threshold, where the groom, and later the couple, are welcomed.",
-    "hi": "दहलीज़ पर बना सजा चौक, जहाँ वर का और बाद में दंपति का स्वागत होता है।"
+    "en": "A circular pattern drawn at the threshold, where the groom, and later the couple, are welcomed.",
+    "hi": "दहलीज़ पर बना गोल, सजा आकार, जहाँ वर का और बाद में दंपति का स्वागत होता है।"
    }
   },
   {
@@ -614,8 +614,8 @@ window.WS_PACK={
   },
   {
    "t": {
-    "en": "Waza and wuri",
-    "hi": "वाज़ा और वुरि"
+    "en": "Waza and wurr",
+    "hi": "वाज़ा और वुर"
    },
    "d": {
     "en": "The family cook, and the mud-and-brick oven he sets up at Livun for all the wedding meals.",
@@ -745,14 +745,14 @@ window.WS_PACK={
    ]
   },
   {
-   "g": "Waza and wuri",
+   "g": "Waza and wurr",
    "en": [
     "waza",
-    "wuri"
+    "wurr"
    ],
    "hi": [
     "वाज़ा",
-    "वुरि"
+    "वुर"
    ]
   },
   {
@@ -767,7 +767,7 @@ window.WS_PACK={
   }
  ],
  "art": {
-  "vyug": "<svg viewBox=\"0 0 72 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><rect x=\"14\" y=\"14\" width=\"44\" height=\"44\" transform=\"rotate(45 36 36)\"/><rect x=\"22\" y=\"22\" width=\"28\" height=\"28\"/><circle cx=\"36\" cy=\"36\" r=\"4\"/></svg>",
+  "vyug": "<svg viewBox=\"0 0 72 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><circle cx=\"36\" cy=\"36\" r=\"28\"/><circle cx=\"36\" cy=\"36\" r=\"23\"/><path d=\"M36.0 30.0Q41.0 22.5 36.0 15.0Q31.0 22.5 36.0 30.0M40.2 31.8Q49.1 30.0 50.8 21.2Q42.0 22.9 40.2 31.8M42.0 36.0Q49.5 41.0 57.0 36.0Q49.5 31.0 42.0 36.0M40.2 40.2Q42.0 49.1 50.8 50.8Q49.1 42.0 40.2 40.2M36.0 42.0Q31.0 49.5 36.0 57.0Q41.0 49.5 36.0 42.0M31.8 40.2Q22.9 42.0 21.2 50.8Q30.0 49.1 31.8 40.2M30.0 36.0Q22.5 31.0 15.0 36.0Q22.5 41.0 30.0 36.0M31.8 31.8Q30.0 22.9 21.2 21.2Q22.9 30.0 31.8 31.8\"/><circle cx=\"36\" cy=\"36\" r=\"4\"/><circle cx=\"36.0\" cy=\"10.5\" r=\"0.9\"/><circle cx=\"45.8\" cy=\"12.4\" r=\"0.9\"/><circle cx=\"54.0\" cy=\"18.0\" r=\"0.9\"/><circle cx=\"59.6\" cy=\"26.2\" r=\"0.9\"/><circle cx=\"61.5\" cy=\"36.0\" r=\"0.9\"/><circle cx=\"59.6\" cy=\"45.8\" r=\"0.9\"/><circle cx=\"54.0\" cy=\"54.0\" r=\"0.9\"/><circle cx=\"45.8\" cy=\"59.6\" r=\"0.9\"/><circle cx=\"36.0\" cy=\"61.5\" r=\"0.9\"/><circle cx=\"26.2\" cy=\"59.6\" r=\"0.9\"/><circle cx=\"18.0\" cy=\"54.0\" r=\"0.9\"/><circle cx=\"12.4\" cy=\"45.8\" r=\"0.9\"/><circle cx=\"10.5\" cy=\"36.0\" r=\"0.9\"/><circle cx=\"12.4\" cy=\"26.2\" r=\"0.9\"/><circle cx=\"18.0\" cy=\"18.0\" r=\"0.9\"/><circle cx=\"26.2\" cy=\"12.4\" r=\"0.9\"/></svg>",
   "door": "<svg viewBox=\"0 0 72 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><path d=\"M18 62V26a18 18 0 0 1 36 0v36\"/><path d=\"M26 62V30a10 10 0 0 1 20 0v32\"/><path d=\"M12 62h48\"/></svg>",
   "mirror": "<svg viewBox=\"0 0 72 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><ellipse cx=\"36\" cy=\"30\" rx=\"16\" ry=\"20\"/><path d=\"M36 50v14M28 64h16\"/><path d=\"M28 24c3-5 9-7 14-4\" opacity=\".6\"/></svg>",
   "hand": "<svg viewBox=\"0 0 72 72\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><path d=\"M10 44c10-2 18-10 26-10s16 8 26 10\"/><path d=\"M14 50c10 0 14-6 22-6s12 6 22 6\"/><circle cx=\"36\" cy=\"22\" r=\"6\"/></svg>",
@@ -855,10 +855,10 @@ window.WS_PACK={
 
 /* Day descriptions as reviewed by AJ (26 Nov 2026) */
 (function(D){
-  D.livun.desc={en:"The wedding begins with Livun. In the old mud-and-timber houses of the Valley, both homes were plastered and cleaned with fresh earth; today they get a thorough clean and wipe-down with water. The waza, the family cook, sets up the wuri, an earthen oven for every wedding meal, the wanvun evenings begin, and {bride}'s poff makes var, a traditional rice dish, for neighbours and relatives.",
-    hi:"विवाह की शुरुआत लिवुन से होती है। घाटी के पुराने मिट्टी और लकड़ी के घरों में दोनों घरों को ताज़ी मिट्टी से लीपा और साफ़ किया जाता था; आज घरों की अच्छी तरह सफ़ाई होती है और पानी से पोंछा जाता है। परिवार के रसोइए, वाज़ा, हर विवाह-भोज के लिए वुरि यानी मिट्टी का चूल्हा बनाते हैं, वनवुन की शामें शुरू होती हैं, और {bride} की पोफ़ पड़ोसियों और संबंधियों के लिए 'वर' नामक पारंपरिक चावल का व्यंजन बनाती हैं।"};
-  D.mas.desc={en:"{bride}'s oiled hair is woven into many tiny braids, the waankh, and her poff unties them one by one while the women sing slow, tender wanvun. Isband is burnt in a kangri and its smoke waved around her and the women to keep away the evil eye. Her hair stays loose until the wedding day.",
-    hi:"{bride} के तेल लगे बालों को कई छोटी-छोटी चोटियों, वांख, में गूँथा जाता है, और उनकी पोफ़ उन्हें एक-एक करके खोलती हैं, जबकि महिलाएँ धीमे, कोमल वनवुन गाती हैं। कांगड़ी में इसबंद जलाकर उसका धुआँ उनके और महिलाओं के चारों ओर घुमाया जाता है, ताकि बुरी नज़र दूर रहे। विवाह के दिन तक उनके बाल खुले रहते हैं।"};
+  D.livun.desc={en:"The wedding begins with Livun. In the old mud-and-timber houses of the Valley, both homes were plastered and cleaned with fresh earth; today they get a thorough clean and wipe-down with water. The waza, the family cook, sets up the wurr, an earthen oven for every wedding meal. Isband is burnt in a kangri and its smoke waved around the family to keep away the evil eye. The wanvun evenings begin, with the women singing to the tumbaknaer, and {bride}'s poff makes var, a traditional rice dish, for neighbours and relatives.",
+    hi:"विवाह की शुरुआत लिवुन से होती है। घाटी के पुराने मिट्टी और लकड़ी के घरों में दोनों घरों को ताज़ी मिट्टी से लीपा और साफ़ किया जाता था; आज घरों की अच्छी तरह सफ़ाई होती है और पानी से पोंछा जाता है। परिवार के रसोइए, वाज़ा, हर विवाह-भोज के लिए वुर यानी मिट्टी का चूल्हा बनाते हैं। कांगड़ी में इसबंद जलाकर उसका धुआँ परिवार के चारों ओर घुमाया जाता है, ताकि बुरी नज़र दूर रहे। वनवुन की शामें शुरू होती हैं, महिलाएँ तुम्बकनार की थाप पर गाती हैं, और {bride} की पोफ़ पड़ोसियों और संबंधियों के लिए 'वर' नामक पारंपरिक चावल का व्यंजन बनाती हैं।"};
+  D.mas.desc={en:"{bride}'s hair is let loose, and her poff, her father's sister, oils it while the women sing slow, tender wanvun. Isband is burnt in a kangri and its smoke waved around her and the women to keep away the evil eye. Her hair stays loose until the wedding day.",
+    hi:"{bride} के बाल खोल दिए जाते हैं, और उनकी पोफ़, यानी बुआ, उनमें तेल लगाती हैं, जबकि महिलाएँ धीमे, कोमल वनवुन गाती हैं। कांगड़ी में इसबंद जलाकर उसका धुआँ उनके और महिलाओं के चारों ओर घुमाया जाता है, ताकि बुरी नज़र दूर रहे। विवाह के दिन तक उनके बाल खुले रहते हैं।"};
   D.kanishran.desc={en:"Before Devgon, at both homes. Relatives hold a clean cloth over {bride} and {groom} by its four corners, and elders pour water, milk, curd, rice and petals through it while the women sing wanvun. A bath follows, then new clothes from the maternal uncle.",
     hi:"देवगोन से पहले, दोनों घरों में। संबंधी {bride} और {groom} के ऊपर एक साफ़ कपड़ा चारों कोनों से थामते हैं, और बड़े उसमें से पानी, दूध, दही, चावल और फूलों की पंखुड़ियाँ डालते हैं, जबकि महिलाएँ वनवुन गाती हैं। फिर स्नान होता है और मामा के दिए नए कपड़े पहने जाते हैं।"};
   D.devgon.desc={en:"At both homes, often the day before the wedding. {bride} and {groom}, their parents and the elders leading it fast until it ends. The mama brings them to the havan, where the purohit invokes Shiva and Parvati, the family deity and the ancestors, and the trousseau is blessed beside the fire. During the day {bride}'s poff fastens her Dejhoor. Kheer and moong-wari follow as prasad, then Duribat, a feast for the maternal relatives.",
@@ -869,8 +869,8 @@ window.WS_PACK={
 (function(P){
   function rite(id){for(var i=0;i<P.rites.length;i++)if(P.rites[i].id===id)return P.rites[i];return null;}
   var R={
-    vyug:{en:"The Vyug is a sacred diagram drawn at the threshold in coloured powders. Some say that stepping onto it, the groom is received at a drawn centre of the world, its four sides open to blessings from every direction.",
-          hi:"व्यूग दहलीज़ पर रंगीन चूर्ण से बनाया गया एक पवित्र रेखांकन है। कुछ लोग मानते हैं कि उस पर क़दम रखकर वर को संसार के खींचे हुए केंद्र पर स्वीकारा जाता है, जिसकी चारों दिशाएँ हर ओर के आशीर्वाद के लिए खुली हैं।"},
+    vyug:{en:"The Vyug is a sacred diagram drawn at the threshold in coloured powders. Some say that stepping onto it, the groom is received at a drawn centre of the world, its circle open to blessings from every direction.",
+          hi:"व्यूग दहलीज़ पर रंगीन चूर्ण से बनाया गया एक पवित्र रेखांकन है। कुछ लोग मानते हैं कि उस पर क़दम रखकर वर को संसार के खींचे हुए केंद्र पर स्वीकारा जाता है, जिसका घेरा हर ओर के आशीर्वाद के लिए खुला है।"},
     dwar:{en:"The doorway is the first line the groom crosses into the bride's home, so it is honoured before he steps through.",
           hi:"द्वार वह पहली रेखा है जिसे पार कर वर वधू के घर में आते हैं, इसलिए उनके भीतर आने से पहले उसका पूजन होता है।"},
     glimpse:{en:"The couple first see each other in a mirror, after the sacred fire is lit, so their first look is shared in the fire's presence.",

@@ -665,3 +665,4 @@ html,body{overflow-x:clip}
 
 /* sample-contacts note, visible */
 .c-note{margin:0 0 14px;padding:10px 14px;border:1px dashed currentColor;border-radius:10px;font-size:.95rem;opacity:.9}
+.stage .vd circle{fill:currentColor;stroke:none}.stage.anim .vd{animation:fadein .6s ease-out both;animation-delay:1.8s}@keyframes fadein{from{opacity:0}to{opacity:1}}
