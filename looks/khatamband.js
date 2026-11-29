@@ -1,7 +1,7 @@
 /* Look: Khatamband. Lake teal and gold, after the geometric walnut ceilings of old Kashmiri homes. */
 (window.WS_LOOKS=window.WS_LOOKS||{}).khatamband={
  artStyle:"geometric",themeColor:"#123A40",aria:"kh_aria",cardTitle:"kh_title",cardKeys:["kh_body","kh_body2"],
- T:{"en": {"kh_aria": "About Khatamband", "kh_title": "Khatamband", "kh_body": "The carved ceilings of old Kashmiri homes, made from small pieces of walnut or deodar fitted together by hand, without nails.", "kh_body2": "This look borrows their geometry: many small pieces, one pattern."}, "hi": {"kh_aria": "खतमबंद के बारे में", "kh_title": "खतमबंद", "kh_body": "पुराने कश्मीरी घरों की नक्काशीदार छतें, जो अखरोट या देवदार की लकड़ी के छोटे-छोटे टुकड़ों को बिना कील के हाथ से जोड़कर बनाई जाती हैं।", "kh_body2": "यह रूप उन्हीं की ज्यामिति से प्रेरित है: अनेक छोटे टुकड़े, एक नक्शा।"}},
+ T:{"en": {"kh_aria": "About Khatamband", "kh_title": "Khatamband", "kh_body": "The geometric wooden ceilings of old Kashmiri homes, made from thin, hand-cut panels of walnut or deodar fitted together without glue or nails.", "kh_body2": "This look borrows their geometry: many small pieces, one pattern."}, "hi": {"kh_aria": "खतमबंद के बारे में", "kh_title": "खतमबंद", "kh_body": "पुराने कश्मीरी घरों की ज्यामितीय लकड़ी की छतें, जो अखरोट या देवदार के हाथ से कटे पतले पैनलों को बिना गोंद या कील के जोड़कर बनाई जाती हैं।", "kh_body2": "यह रूप उन्हीं की ज्यामिति से प्रेरित है: अनेक छोटे टुकड़े, एक नक्शा।"}},
  ornament:function(){return khSvg();}
 };
 function khSvg(){
