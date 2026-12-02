@@ -14,7 +14,7 @@ const MAIN = 'https://theweddingstory.pixelandink.in';
 
 const LOOKS = {
   marigold: { bg: '#FFF6E8', img: 'og-marigold.jpg', alt: 'Strings of marigold flowers on ivory', name: 'Marigold' },
-  khatamband: { bg: '#0B2529', img: 'og-khatamband.jpg', alt: 'A carved geometric ceiling rosette in gold on deep teal', name: 'Khatamband' },
+  khatamband: { bg: '#0B2529', img: 'og-khatamband.jpg', alt: 'A geometric ceiling rosette in gold on deep teal', name: 'Khatamband' },
   dejhoor: { bg: '#2B1D16', img: 'og-v2.jpg', alt: 'A gold Dejhoor on walnut', name: 'Dejhoor' },
 };
 
